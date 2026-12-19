@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall
+Logistic Regression,0.96,0.9856,0.952
+Random Forest,1.0,1.0,1.0
+KNN,0.901,0.9566,0.887
